@@ -93,7 +93,7 @@ function Navbar({ activeSection }) {
   return (
     <>
       <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
-        <div className="nav-logo">La <em>Stella</em> Nera</div>
+        <div className="nav-logo">Ember <em>Kitchen</em></div>
         <ul className="nav-links">
           {links.map(l => (
             <li key={l.href}>
@@ -141,7 +141,7 @@ function Hero() {
       <div className="hero-bg" ref={bgRef} />
       <div className="hero-content">
         <p className="hero-eyebrow">Established 2011 · Gurugram, India</p>
-        <h1 className="hero-title">La <em>Stella</em><br />Nera</h1>
+        <h1 className="hero-title">Ember <em>Kitchen</em></h1>
         <p className="hero-subtitle">Where the soul of Italy meets the heart of India</p>
         <div className="hero-actions">
           <button className="btn-primary" onClick={() => document.querySelector('#reservation')?.scrollIntoView({ behavior: 'smooth' })}>
@@ -198,7 +198,7 @@ function About() {
         <h2 className="section-title">A Taste of Italy<br />in Every Bite</h2>
         <GoldDivider />
         <p className="about-para">
-          Born in the kitchens of Bologna, Chef Alessandro Romano brought his grandmother's recipes across continents to create La Stella Nera — the Black Star — a dining room where authentic Italian tradition meets the finest seasonal produce of the Indian subcontinent.
+          Born in the kitchens of Bologna, Chef Alessandro Romano brought his grandmother's recipes across continents to create Ember Kitchen — the Black Star — a dining room where authentic Italian tradition meets the finest seasonal produce of the Indian subcontinent.
         </p>
         <p className="about-para">
           Our menu changes with the seasons, our pasta is rolled each morning, and our wine cellar holds over three hundred labels curated from across the Italian peninsula. Every detail, from the hand-thrown ceramic plates to the low candlelight, is designed to make you feel 4,000 miles away.
@@ -418,14 +418,14 @@ function Contact() {
               <div className="contact-icon"><Phone size={20} /></div>
               <div>
                 <p className="contact-card-label">Reservations & Enquiries</p>
-                <p className="contact-card-value">+91 124 456 7890<br />+91 98765 43210</p>
+                <p className="contact-card-value">+91 90000 00001<br />+91 90000 00002</p>
               </div>
             </div>
             <div className="contact-card">
               <div className="contact-icon"><Mail size={20} /></div>
               <div>
                 <p className="contact-card-label">Email</p>
-                <p className="contact-card-value">hello@lastellanera.com<br />reservations@lastellanera.com</p>
+                <p className="contact-card-value">hello@emberkitchen.com<br />reservations@emberkitchen.com</p>
               </div>
             </div>
           </div>
@@ -442,7 +442,7 @@ function Contact() {
 
         <div className="map-container">
           <iframe
-            title="La Stella Nera Location"
+            title="Ember Location Location"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.2775847456!2d77.08785!3d28.47225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d19d582e38859%3A0x2cf5fe8e5c64b1e!2sDLF%20Phase%202%2C%20Gurugram%2C%20Haryana!5e0!3m2!1sen!2sin!4v1706000000000!5m2!1sen!2sin"
             allowFullScreen=""
             loading="lazy"
@@ -461,7 +461,7 @@ function Footer() {
       <div className="footer-inner">
         <div className="footer-top">
           <div className="footer-brand">
-            <div className="nav-logo">La <em style={{fontStyle:'italic', color:'var(--gold)'}}>Stella</em> Nera</div>
+            <div className="nav-logo">Ember <em style={{fontStyle:'italic', color:'var(--gold)'}}>Kitchen</em> </div>
             <p className="footer-tagline">Where the soul of Italy meets the heart of India. Open since 2011.</p>
             <div className="footer-socials">
               <a href="#" className="social-btn" aria-label="Instagram"><Instagram size={16} /></a>
@@ -495,7 +495,7 @@ function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p className="footer-copy">© 2024 <em>La Stella Nera</em>. All rights reserved. DLF Phase 2, Gurugram.</p>
+          <p className="footer-copy">© 2024 Ember <em>Kitchen</em>. All rights reserved. DLF Phase 2, Gurugram.</p>
           <p className="footer-copy">Designed with <em>♥</em> for fine dining experiences.</p>
         </div>
       </div>
